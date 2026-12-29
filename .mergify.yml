@@ -1,0 +1,4 @@
+queue_rules:
+  - name: default
+    queue_conditions:
+      - label = canary-sanh-mergify-v-pub
