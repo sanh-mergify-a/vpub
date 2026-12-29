@@ -1,4 +1,5 @@
 queue_rules:
   - name: default
-    queue_conditions:
-      - label = canary-sanh-mergify-v-pub
+    merge_method: merge
+conflict_resolvers:
+  - auto: true
